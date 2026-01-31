@@ -1,0 +1,57 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #eef2f3;
+}
+
+.container {
+  width: 420px;
+  margin: 50px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+input {
+  padding: 8px;
+  width: 65%;
+}
+
+button {
+  padding: 8px;
+  margin-left: 4px;
+  cursor: pointer;
+}
+
+/* .counter {
+  margin-top: 10px;
+  font-weight: bold;
+} */
+
+ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.todo-text {
+  border: none;
+  background: transparent;
+  width: 150px;
+}
+
+/* .done {
+  text-decoration: line-through;
+  color: gray;
+} */
+
+.focus-input {
+  border-bottom: 2px solid black;
+  outline: none;
+}
